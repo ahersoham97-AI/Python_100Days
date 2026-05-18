@@ -1,0 +1,7 @@
+def greet_with(name, location):
+    print(f"Hello {name}")
+    print(f"what is it like in {location}")
+
+# greet_with("John", "London")
+
+greet_with(location="london",name="Soham")
